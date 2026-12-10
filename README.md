@@ -1,4 +1,4 @@
-## el que lee es gay
+## estoy trabajando...
 
 <!--
 **FrancoAguiar/FrancoAguiar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
